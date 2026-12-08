@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+.navbar {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+
+    width: 220px;
+    padding: 25px;
+
+    border-radius: 18px;
+
+    background: rgba(35, 35, 35, 0.60);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, .15);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .5);
+
+    z-index: 1000;
+}
+
+.navbar h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #d4af37;
+    letter-spacing: normal;
+}
+
+.navbar ul {
+    list-style: none;
+}
+
+.navbar li {
+    margin: 18px 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.navbar a:hover {
+    color: #d4af37;
+}
+
+/* Todas as seções da página */
+section {
+    padding: 40px 120px;
+}
+
+/* Primeira seção (Sobre) */
+.about {
+    padding-top: 20px;
+}
+/* ===== Versão para celular ===== */
+@media (max-width: 768px) {
+    #root section {
+        padding: 30px 20px;
+    }
+
+    /* Espaço para a barra fixa do topo */
+    #root .about {
+        padding-top: 110px;
+        gap: 30px;
+    }
+
+    #root .about-content p,
+    #root .location-content p {
+        text-align: left;
+        font-size: 1.05rem;
+        line-height: 1.8;
+    }
+
+    #root .about-content h2,
+    #root .location-content h2,
+    #root .menu h2,
+    #root .wines h2,
+    #root .contact h2 {
+        font-size: 2.8rem;
+    }
+
+    #root .location-content {
+        margin: 30px auto;
+        padding: 0;
+    }
+
+    #root .menu,
+    #root .wines,
+    #root .contact {
+        padding: 50px 16px;
+    }
+
+    #root .menu-category {
+        font-size: 2rem;
+    }
+
+    #root .menu-description,
+    #root .wines-description {
+        font-size: 1rem;
+        margin-bottom: 35px;
+    }
+
+    #root .menu-grid,
+    #root .wines-grid {
+        gap: 20px;
+    }
+
+    /* Telefone, ícone e dica não ficam apertados */
+    #root .contact-block p {
+        font-size: 1rem;
+    }
+}

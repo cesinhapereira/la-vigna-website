@@ -1,0 +1,94 @@
+.wines {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.wines h2 {
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    font-size: 4rem;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.wines-description {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #f5f5f5;
+}
+
+.wines-group {
+    margin-bottom: 50px;
+}
+
+.wines-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.wine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 10px;
+    border-radius: 15px;
+    transition: background .3s ease, transform .3s ease;
+}
+
+.wine:hover {
+    background: rgba(212, 175, 55, .08);
+    transform: translateY(-6px);
+}
+
+.garrafa {
+    width: 85px;
+    height: auto;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .6));
+}
+
+.wine figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.wine-name {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+.wine-info {
+    color: #f5f5f5;
+    font-size: .9rem;
+    opacity: .8;
+}
+
+@media (max-width: 768px) {
+    .wines-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Uvas e acompanhamento */
+.wine {
+    border: 2px solid #d4af37;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.wine-detail {
+    color: #f5f5f5;
+    font-size: .88rem;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+.wine-detail strong {
+    color: #d4af37;
+}

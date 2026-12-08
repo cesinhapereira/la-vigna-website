@@ -1,0 +1,113 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.wine-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background-image: url("/assets/wine_wallpaper.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 60px;
+    padding-top: 60px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h1 {
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    font-size: 7rem;
+    color: #d4af37;
+    letter-spacing: normal;
+    margin-bottom: 15px;
+}
+
+.intro-logo {
+    display: block;
+    width: min(640px, 90vw);
+    height: auto;
+    margin: 0 auto;
+}
+
+.slogan {
+    font-size: 1.5rem;
+    color: #f5f5f5;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: justify;
+}
+
+.about-content h2 {
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    color: #d4af37;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 3.6rem;
+}
+
+.about-content p {
+    font-size: 1.15rem;
+    line-height: 1.9;
+}
+
+.location-content {
+    max-width: 1000px;
+    margin: 80px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.location-content h2 {
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    font-size: 3.6rem;
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.location-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.location-image {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 30px auto;
+    border-radius: 12px;
+    object-fit: cover;
+}

@@ -1,0 +1,6 @@
+/* Fonte dos títulos dourados.
+   Para trocar, mude o link do Google Fonts no index.html e o nome aqui.
+   Outras opções: 'Pinyon Script', 'Italianno'. */
+:root {
+  --fonte-titulo: 'Great Vibes', cursive;
+}

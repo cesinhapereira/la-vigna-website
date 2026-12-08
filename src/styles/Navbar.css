@@ -1,0 +1,147 @@
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: 2.8rem;
+  line-height: 1;
+  letter-spacing: normal;
+}
+
+.logo .word:first-child {
+  margin-bottom: 4px; /* 👈 aumenta aqui o espaço vertical */
+}
+.navbar {
+  background: rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(8px);
+  border: none;
+  box-shadow: none;
+}
+
+.logo-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Links do menu lateral: centralizados e em negrito */
+.navbar ul {
+  text-align: center;
+}
+
+.navbar a {
+  font-weight: bold;
+}
+
+/* Uvinha que aparece ao passar o mouse nos links do menu */
+.navbar a {
+  position: relative;
+  display: inline-block;
+}
+
+.navbar a::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 50%;
+  width: 16px;
+  height: 22px;
+  background: url("/uva-marcador.svg") no-repeat center / contain;
+  opacity: 0;
+  transform: translate(-6px, -50%);
+  transition: opacity .3s, transform .3s;
+}
+
+.navbar a:hover::before {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+/* ===== Versão para celular ===== */
+
+/* Botão "hambúrguer": escondido no computador */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  border-radius: 2px;
+  background: #d4af37;
+  transition: transform .3s ease, opacity .3s ease;
+}
+
+/* Vira um "X" quando o menu está aberto */
+.menu-toggle.aberto span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.menu-toggle.aberto span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.aberto span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  /* O menu lateral vira uma barra fixa no topo */
+  .navbar {
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px);
+  }
+
+  .navbar h1 {
+    margin-bottom: 0;
+  }
+
+  .logo-img {
+    width: 130px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  /* Links escondidos até tocar no hambúrguer */
+  .navbar ul {
+    display: none;
+    width: 100%;
+    padding: 10px 0 6px;
+  }
+
+  .navbar ul.aberto {
+    display: block;
+  }
+
+  .navbar li {
+    margin: 14px 0;
+  }
+
+  .navbar a {
+    font-size: 1.15rem;
+  }
+}
