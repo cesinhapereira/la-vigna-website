@@ -6,6 +6,16 @@ Desenvolvi ele em primeiro lugar pela vontade de criar uma página para meu port
 
 Pensei em ir além do que o restaurante oferece, sobretudo contando uma história de amor pelo serviço que ele presta.
 
+## Capturas de tela
+
+![Página inicial com a logo e Nossa História](screenshots/pic1.png)
+
+![Nosso Menu, com os Pratos de Entrada](screenshots/pic2.png)
+
+![Contatos e Horários de Atendimento](screenshots/pic3.png)
+
+<img src="screenshots/pic4.png" alt="Versão para celular, com o menu aberto" width="320">
+
 ## O que você encontra no site
 
 - **Nossa História:** a trajetória do restaurante, de suas origens na Itália até Pouso Alegre.
